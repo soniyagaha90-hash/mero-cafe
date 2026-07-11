@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celebration Craft | Premium Event Management</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-blur {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased overflow-x-hidden">
+
+    <!-- ========================================== -->
+    <!-- NAVIGATION BAR                             -->
+    <!-- ========================================== -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-transparent py-6">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 group">
+                <span class="font-serif text-2xl lg:text-3xl font-bold tracking-wide transition-colors duration-300 text-white id-nav-logo">
+                    Celebration<span class="text-amber-500 group-hover:text-amber-400 transition-colors">Craft</span>
+                </span>
+            </a>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center gap-8 lg:gap-10 font-medium tracking-wide text-sm uppercase">
+                <a href="#hero" class="transition-colors duration-300 text-white/90 hover:text-amber-400 id-nav-link">Home</a>
+                <a href="#services" class="transition-colors duration-300 text-white/90 hover:text-amber-400 id-nav-link">Services</a>
+                <a href="#gallery" class="transition-colors duration-300 text-white/90 hover:text-amber-400 id-nav-link">Portfolio</a>
+                <a href="#venues" class="transition-colors duration-300 text-white/90 hover:text-amber-400 id-nav-link">Venues</a>
+                <a href="#pricing" class="transition-colors duration-300 text-white/90 hover:text-amber-400 id-nav-link">Packages</a>
+                <a href="#about" class="transition-colors duration-300 text-white/90 hover:text-amber-400 id-nav-link">About Us</a>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="hidden md:flex items-center">
+                <a href="#contact" class="px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest border transition-all duration-300 border-white text-white hover:bg-amber-500 hover:border-amber-500 hover:text-white id-nav-btn">
+                    Get a Quote
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="md:hidden flex flex-col justify-between w-6 h-4 text-white focus:outline-none z-50">
+                <span class="w-full h-0.5 bg-current transition-all duration-300 origin-left" id="bar1"></span>
+                <span class="w-full h-0.5 bg-current transition-all duration-300" id="bar2"></span>
+                <span class="w-full h-0.5 bg-current transition-all duration-300 origin-left" id="bar3"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="fixed inset-0 bg-stone-950/95 z-40 flex flex-col justify-center items-center gap-8 text-center translate-x-full transition-transform duration-500 md:hidden">
+            <a href="#hero" class="mobile-link font-serif text-2xl text-white hover:text-amber-400 transition-colors">Home</a>
+            <a href="#services" class="mobile-link font-serif text-2xl text-white hover:text-amber-400 transition-colors">Services</a>
+            <a href="#gallery" class="mobile-link font-serif text-2xl text-white hover:text-amber-400 transition-colors">Portfolio</a>
+            <a href="#venues" class="mobile-link font-serif text-2xl text-white hover:text-amber-400 transition-colors">Venues</a>
+            <a href="#pricing" class="mobile-link font-serif text-2xl text-white hover:text-amber-400 transition-colors">Packages</a>
+            <a href="#about" class="mobile-link font-serif text-2xl text-white hover:text-amber-400 transition-colors">About Us</a>
+            <a href="#contact" class="mobile-link mt-4 px-8 py-3 rounded-full text-sm font-semibold uppercase tracking-widest bg-amber-500 text-white hover:bg-amber-600 transition-colors">
+                Get a Quote
+            </a>
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- HERO SECTION                               -->
+    <!-- ========================================== -->
+    <section id="hero" class="relative h-screen flex items-center justify-center overflow-hidden bg-stone-900">
+        <!-- Background Banner Video/Image Placeholder -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=2000" 
+                 alt="Luxury Event Decor" class="w-full h-full object-cover scale-105 animate-[pulse_8s_infinite_alternate] opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-stone-950/50 via-stone-900/40 to-stone-50"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 max-w-5xl px-6 mx-auto text-center text-white mt-16">
+            <span class="inline-block px-4 py-1.5 mb-6 rounded-full border border-amber-400/40 bg-amber-400/10 text-amber-400 font-semibold text-xs tracking-widest uppercase animate-fade-in">
+                Luxury Event Planners & Designers
+            </span>
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] mb-6">
+                Crafting Moments That <br><span class="italic text-amber-300 font-normal">Live Forever</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-stone-200 text-base sm:text-lg lg:text-xl font-light leading-relaxed mb-10">
+                From luxury fairytale weddings to milestone birthdays and high-end corporate events, we manage everything beautifully down to the last detail.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-full bg-amber-500 text-stone-950 text-sm font-bold uppercase tracking-widest hover:bg-amber-400 transition-all duration-300 shadow-xl shadow-amber-500/10 hover:shadow-amber-400/20 transform hover:-translate-y-0.5">
+                    Plan Your Event
+                </a>
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-full border border-white/30 text-white text-sm font-bold uppercase tracking-widest hover:bg-white/10 transition-all duration-300 backdrop-blur-sm">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+
+        <!-- Bottom Stats Bar Grid -->
+        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 w-full max-w-5xl px-6 hidden lg:block z-10">
+            <div class="grid grid-cols-4 gap-6 p-6 rounded-2xl bg-stone-900/60 border border-white/10 backdrop-blur-md shadow-2xl">
+                <div class="text-center border-r border-white/10 last:border-0">
+                    <p class="font-serif text-3xl font-bold text-amber-400">12+</p>
+                    <p class="text-xs text-stone-300 uppercase tracking-wider mt-1">Years Experience</p>
+                </div>
+                <div class="text-center border-r border-white/10 last:border-0">
+                    <p class="font-serif text-3xl font-bold text-amber-400">1,500+</p>
+                    <p class="text-xs text-stone-300 uppercase tracking-wider mt-1">Events Managed</p>
+                </div>
+                <div class="text-center border-r border-white/10 last:border-0">
+                    <p class="font-serif text-3xl font-bold text-amber-400">99%</p>
+                    <p class="text-xs text-stone-300 uppercase tracking-wider mt-1">Happy Clients</p>
+                </div>
+                <div class="text-center border-r border-white/10 last:border-0">
+                    <p class="font-serif text-3xl font-bold text-amber-400">45+</p>
+                    <p class="text-xs text-stone-300 uppercase tracking-wider mt-1">Global Awards</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- CLIENT LOGOS / TRUSTED SECTION            -->
+    <!-- ========================================== -->
+    <section class="py-12 bg-stone-50 border-b border-stone-200">
+        <div class="max-w-7xl px-6 mx-auto text-center">
+            <p class="text-xs font-semibold text-stone-400 uppercase tracking-widest mb-8">Featured & Trusted Partnerships</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 lg:gap-20 opacity-50 contrast-125 mix-blend-luminosity">
+                <span class="font-serif text-xl tracking-wider font-extrabold text-stone-700">VOGUE EVENTS</span>
+                <span class="font-serif text-xl tracking-wider font-extrabold text-stone-700">THE KNOT</span>
+                <span class="font-serif text-xl tracking-wider font-extrabold text-stone-700">BRIDES MAG</span>
+                <span class="font-serif text-xl tracking-wider font-extrabold text-stone-700">HOTEL DE LUXE</span>
+                <span class="font-serif text-xl tracking-wider font-extrabold text-stone-700">METROPOLIS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SERVICES SECTION (INTERACTIVE TABS)       -->
+    <!-- ========================================== -->
+    <section id="services" class="py-24 lg:py-32 bg-stone-50">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-3">Our Core Expertise</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-stone-900 mb-6">Exquisite Events, Flawlessly Executed</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto rounded"></div>
+            </div>
+
+            <!-- Tab Buttons Container -->
+            <div class="flex flex-wrap justify-center gap-2 mb-16 p-1.5 max-w-4xl mx-auto rounded-xl bg-stone-100 border border-stone-200/60">
+                <button onclick="switchTab('wedding')" id="tab-btn-wedding" class="tab-btn active px-6 py-3 rounded-lg text-sm font-semibold tracking-wide transition-all duration-300 flex items-center gap-2 bg-white text-stone-900 shadow-sm">
+                    <i class="fa-solid fa-ring text-amber-500"></i> Luxury Weddings
+                </button>
+                <button onclick="switchTab('birthday')" id="tab-btn-birthday" class="tab-btn px-6 py-3 rounded-lg text-sm font-semibold tracking-wide transition-all duration-300 flex items-center gap-2 text-stone-600 hover:text-stone-900">
+                    <i class="fa-solid fa-cake-candles text-stone-400"></i> Birthdays & Parties
+                </button>
+                <button onclick="switchTab('corporate')" id="tab-btn-corporate" class="tab-btn px-6 py-3 rounded-lg text-sm font-semibold tracking-wide transition-all duration-300 flex items-center gap-2 text-stone-600 hover:text-stone-900">
+                    <i class="fa-solid fa-briefcase text-stone-400"></i> Corporate Events
+                </button>
+                <button onclick="switchTab('anniversary')" id="tab-btn-anniversary" class="tab-btn px-6 py-3 rounded-lg text-sm font-semibold tracking-wide transition-all duration-300 flex items-center gap-2 text-stone-600 hover:text-stone-900">
+                    <i class="fa-solid fa-champagne-glasses text-stone-400"></i> Custom Themes
+                </button>
+            </div>
+
+            <!-- Tab Content Screens -->
+            <!-- Tab 1: Wedding -->
+            <div id="tab-wedding" class="tab-content grid lg:grid-cols-12 gap-12 items-center transition-all duration-500 opacity-100 block">
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="font-serif text-3xl lg:text-4xl font-bold text-stone-900">Fairytale Wedding Design & Planning</h3>
+                    <p class="text-stone-600 leading-relaxed font-light">
+                        We turn your dream love story into a breathtaking physical reality. From grand ballroom setups to romantic beachside unions, our full-service design covers invitations, catering options, layout curation, flower architecture, and runtime logistics.
+                    </p>
+                    <ul class="space-y-3 font-medium text-stone-700">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Full-service Vendor Negotiations</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Custom Floral and Lighting Architecture</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Day-of Timeline Directing & Coordination</li>
+                    </ul>
+                    <div class="pt-4">
+                        <a href="#contact" class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-amber-600 hover:text-amber-700 group transition-colors">
+                            Consult a Wedding Specialist <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-12 gap-4">
+                    <div class="col-span-8 h-80 rounded-2xl overflow-hidden shadow-md">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1000" alt="Wedding Decor" class="w-full h-full object-cover">
+                    </div>
+                    <div class="col-span-4 h-80 rounded-2xl overflow-hidden shadow-md mt-8">
+                        <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&q=80&w=600" alt="Bride and Groom" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Birthday -->
+            <div id="tab-birthday" class="tab-content grid lg:grid-cols-12 gap-12 items-center transition-all duration-500 opacity-0 hidden">
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="font-serif text-3xl lg:text-4xl font-bold text-stone-900">Spectacular Birthdays & Social Bashes</h3>
+                    <p class="text-stone-600 leading-relaxed font-light">
+                        Celebrate another beautiful chapter of life with flair. From intimate golden milestone celebrations to dynamic animated kid wonderlands, we deploy beautiful sensory setups, immersive photo booths, and bespoke custom entertainment options.
+                    </p>
+                    <ul class="space-y-3 font-medium text-stone-700">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Curated Themed Backdrops & Balloon Sculptures</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Top-tier Custom Cake & Dessert Bars</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Premium Sound, DJ, & Light Engineering</li>
+                    </ul>
+                    <div class="pt-4">
+                        <a href="#contact" class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-amber-600 hover:text-amber-700 group transition-colors">
+                            Book a Party Planner <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-12 gap-4">
+                    <div class="col-span-4 h-80 rounded-2xl overflow-hidden shadow-md mt-8">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&q=80&w=600" alt="Birthday Party" class="w-full h-full object-cover">
+                    </div>
+                    <div class="col-span-8 h-80 rounded-2xl overflow-hidden shadow-md">
+                        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=1000" alt="Party Lights" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 3: Corporate -->
+            <div id="tab-corporate" class="tab-content grid lg:grid-cols-12 gap-12 items-center transition-all duration-500 opacity-0 hidden">
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="font-serif text-3xl lg:text-4xl font-bold text-stone-900">Polished Corporate Events & Galas</h3>
+                    <p class="text-stone-600 leading-relaxed font-light">
+                        Aligning perfectly with your company's luxury brand values. We architect pristine corporate networking events, grand annual award ceremonies, product launches, and celebratory gala functions designed to impress external partners and employees alike.
+                    </p>
+                    <ul class="space-y-3 font-medium text-stone-700">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Advanced Integrated Audio-Visual Production</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> VIP Security, Registrations & Guest Hosting</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Creative Digital & Physical Media Branding</li>
+                    </ul>
+                    <div class="pt-4">
+                        <a href="#contact" class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-amber-600 hover:text-amber-700 group transition-colors">
+                            Connect with Corporate Team <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-12 gap-4">
+                    <div class="col-span-8 h-80 rounded-2xl overflow-hidden shadow-md">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=1000" alt="Corporate Conference" class="w-full h-full object-cover">
+                    </div>
+                    <div class="col-span-4 h-80 rounded-2xl overflow-hidden shadow-md mt-8">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=600" alt="Corporate Gala" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 4: Anniversary / Custom -->
+            <div id="tab-anniversary" class="tab-content grid lg:grid-cols-12 gap-12 items-center transition-all duration-500 opacity-0 hidden">
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="font-serif text-3xl lg:text-4xl font-bold text-stone-900">Custom Milestone Themes & Ceremonies</h3>
+                    <p class="text-stone-600 leading-relaxed font-light">
+                        Every significant milestone warrants a bespoke environment. We create thematic tailored concepts for silver/golden anniversaries, renewal ceremonies, and art-directed private dinners tailored to your specific imagination.
+                    </p>
+                    <ul class="space-y-3 font-medium text-stone-700">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Custom Narrative-based Theme Curation</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Luxury Live Musicians & Performance Hiring</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-amber-500 text-sm"></i> Fine Dining Menu Structuring & Wine Pairings</li>
+                    </ul>
+                    <div class="pt-4">
+                        <a href="#contact" class="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-amber-600 hover:text-amber-700 group transition-colors">
+                            Design a Custom Concept <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-12 gap-4">
+                    <div class="col-span-4 h-80 rounded-2xl overflow-hidden shadow-md mt-8">
+                        <img src="https://images.unsplash.com/photo-1519225495810-7512c696505a?auto=format&fit=crop&q=80&w=600" alt="Anniversary Table" class="w-full h-full object-cover">
+                    </div>
+                    <div class="col-span-8 h-80 rounded-2xl overflow-hidden shadow-md">
+                        <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&q=80&w=1000" alt="Celebration Decor" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FILTERABLE PORTFOLIO / GALLERY SECTION    -->
+    <!-- ========================================== -->
+    <section id="gallery" class="py-24 lg:py-32 bg-stone-900 text-white">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                <div>
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-3">Our Visual Canvas</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight">Portraits of Real Celebrations</h2>
+                </div>
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterGallery('all')" id="filter-btn-all" class="filter-btn active px-5 py-2 rounded-full text-xs font-semibold tracking-wider uppercase border border-amber-400 bg-amber-400 text-stone-950 transition-all duration-300">All Project Files</button>
+                    <button onclick="filterGallery('wedding')" id="filter-btn-wedding" class="filter-btn px-5 py-2 rounded-full text-xs font-semibold tracking-wider uppercase border border-white/20 hover:border-white text-stone-300 hover:text-white transition-all duration-300">Weddings</button>
+                    <button onclick="filterGallery('birthday')" id="filter-btn-birthday" class="filter-btn px-5 py-2 rounded-full text-xs font-semibold tracking-wider uppercase border border-white/20 hover:border-white text-stone-300 hover:text-white transition-all duration-300">Birthdays</button>
+                    <button onclick="filterGallery('corporate')" id="filter-btn-corporate" class="filter-btn px-5 py-2 rounded-full text-xs font-semibold tracking-wider uppercase border border-white/20 hover:border-white text-stone-300 hover:text-white transition-all duration-300">Corporate</button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid Elements -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Card 1 -->
+                <div class="gallery-item group relative h-96 rounded-2xl overflow-hidden shadow-xl transition-all duration-500 hover:-translate-y-2" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1507504038482-7621c330ecff?auto=format&fit=crop&q=80&w=800" alt="Elegance Wedding" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 z-10">
+                        <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block mb-2">Wedding</span>
+                        <h4 class="font-serif text-xl font-bold mb-1">The Enchanted Royal Ballroom Wedding</h4>
+                        <p class="text-xs text-stone-300 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-300">Grand Hyatt Regency, London</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="gallery-item group relative h-96 rounded-2xl overflow-hidden shadow-xl transition-all duration-500 hover:-translate-y-2" data-category="birthday">
+                    <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&q=80&w=800" alt="Neon Birthday" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 z-10">
+                        <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block mb-2">Birthday Party</span>
+                        <h4 class="font-serif text-xl font-bold mb-1">Neon & Glow 30th Birthday Bash</h4>
+                        <p class="text-xs text-stone-300 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-300">The Warehouse District, NYC</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="gallery-item group relative h-96 rounded-2xl overflow-hidden shadow-xl transition-all duration-500 hover:-translate-y-2" data-category="corporate">
+                    <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=800" alt="Tech Summit" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 z-10">
+                        <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block mb-2">Corporate</span>
+                        <h4 class="font-serif text-xl font-bold mb-1">Global tech Summit & Gala dinner</h4>
+                        <p class="text-xs text-stone-300 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-300">Silicon Innovation Hub</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="gallery-item group relative h-96 rounded-2xl overflow-hidden shadow-xl transition-all duration-500 hover:-translate-y-2" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1544033527-b192daee1f5b?auto=format&fit=crop&q=80&w=800" alt="Ocean Union" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 z-10">
+                        <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block mb-2">Wedding</span>
+                        <h4 class="font-serif text-xl font-bold mb-1">Boho Coastal Sunset Marriage</h4>
+                        <p class="text-xs text-stone-300 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-300">Amalfi Riviera Beach, Italy</p>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="gallery-item group relative h-96 rounded-2xl overflow-hidden shadow-xl transition-all duration-500 hover:-translate-y-2" data-category="corporate">
+                    <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&q=80&w=800" alt="Charity Gala" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 z-10">
+                        <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block mb-2">Corporate</span>
+                        <h4 class="font-serif text-xl font-bold mb-1">Annual Charity Foundation Auction</h4>
+                        <p class="text-xs text-stone-300 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-300">Metropolitan Museum Hall</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="gallery-item group relative h-96 rounded-2xl overflow-hidden shadow-xl transition-all duration-500 hover:-translate-y-2" data-category="birthday">
+                    <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&q=80&w=800" alt="Sweet 16" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+                    <div class="absolute bottom-0 left-0 w-full p-8 z-10">
+                        <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block mb-2">Birthday Party</span>
+                        <h4 class="font-serif text-xl font-bold mb-1">Pastel Dreams Sweet Sixteen</h4>
+                        <p class="text-xs text-stone-300 font-light opacity-0 group-hover:opacity-100 transition-opacity duration-300">The Botanical Conservatory</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- INTERACTIVE VENUE EXPLORER                -->
+    <!-- ========================================== -->
+    <section id="venues" class="py-24 lg:py-32 bg-stone-100">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-3">Premium Locations</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-stone-900 mb-6">Explore Our Elite Partner Venues</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto rounded"></div>
+            </div>
+
+            <!-- Venue Grid Info Slider Interactive System -->
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Left: Venue Thumb Links -->
+                <div class="lg:col-span-4 flex flex-col gap-4">
+                    <div id="venue-card-0" onclick="showVenue(0)" class="venue-thumb active p-5 rounded-xl border-2 border-amber-500 bg-white shadow-sm cursor-pointer transition-all duration-300">
+                        <h4 class="font-serif font-bold text-lg text-stone-900">The Grand Emerald Glasshouse</h4>
+                        <p class="text-xs text-stone-500 mt-1"><i class="fa-solid fa-location-dot text-amber-500 mr-1"></i> Beverly Hills, California</p>
+                    </div>
+                    <div id="venue-card-1" onclick="showVenue(1)" class="venue-thumb p-5 rounded-xl border border-stone-200 bg-white hover:border-stone-300 cursor-pointer transition-all duration-300">
+                        <h4 class="font-serif font-bold text-lg text-stone-900">Château de Lumière Estate</h4>
+                        <p class="text-xs text-stone-500 mt-1"><i class="fa-solid fa-location-dot text-amber-500 mr-1"></i> Loire Valley, France</p>
+                    </div>
+                    <div id="venue-card-2" onclick="showVenue(2)" class="venue-thumb p-5 rounded-xl border border-stone-200 bg-white hover:border-stone-300 cursor-pointer transition-all duration-300">
+                        <h4 class="font-serif font-bold text-lg text-stone-900">The Horizon Sky Deck Lounge</h4>
+                        <p class="text-xs text-stone-500 mt-1"><i class="fa-solid fa-location-dot text-amber-500 mr-1"></i> Downtown Skyline, Chicago</p>
+                    </div>
+                </div>
+
+                <!-- Right Display Pane -->
+                <div class="lg:col-span-8 bg-white border border-stone-200/80 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between">
+                    <div class="h-96 w-full relative">
+                        <img id="venue-display-img" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=1200" alt="Venue Display" class="w-full h-full object-cover transition-all duration-500">
+                        <div class="absolute top-4 right-4 bg-stone-950/80 text-white font-medium text-xs px-3 py-1.5 rounded-full backdrop-blur-sm shadow">
+                            <span id="venue-display-capacity">Cap: 450 Guests</span>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 id="venue-display-title" class="font-serif text-2xl lg:text-3xl font-bold text-stone-900">The Grand Emerald Glasshouse</h3>
+                        <p id="venue-display-desc" class="text-stone-600 font-light text-sm leading-relaxed">
+                            An absolute dream structure architected from dynamic panoramic clear-pane smart glass ceiling structures. Offers pristine lush natural climate integrations perfect for luxury daytime botanical unions or evening starlight galas.
+                        </p>
+                        <div class="pt-2 flex flex-wrap gap-6 text-xs font-semibold uppercase tracking-wider text-stone-700">
+                            <span><i class="fa-solid fa-wifi text-amber-500 mr-2"></i> High-Speed Audio Network</span>
+                            <span><i class="fa-solid fa-utensils text-amber-500 mr-2"></i> In-House 5-Star Catering</span>
+                            <span><i class="fa-solid fa-square-parking text-amber-500 mr-2"></i> Valet Parking Hub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- PRICING PACKAGES SECTION                   -->
+    <!-- ========================================== -->
+    <section id="pricing" class="py-24 lg:py-32 bg-stone-50">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto">
+            
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-3">Investment Plans</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-stone-900 mb-6">Transparent Packages For Your Needs</h2>
+                <div class="w-16 h-1 bg-amber-500 mx-auto rounded"></div>
+            </div>
+
+            <!-- Package Cards Layout Grid -->
+            <div class="grid md:grid-cols-3 gap-8 items-stretch">
+                <!-- Package 1 -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative">
+                    <div>
+                        <span class="text-xs font-bold text-stone-400 uppercase tracking-widest block mb-1">Essential Planning</span>
+                        <h3 class="font-serif text-2xl font-bold text-stone-900 mb-4">Silver Elegance</h3>
+                        <div class="mb-6 flex items-baseline gap-1">
+                            <span class="text-3xl font-serif font-bold text-stone-900">$3,499</span>
+                            <span class="text-stone-500 text-xs">/ Fixed Event Base</span>
+                        </div>
+                        <p class="text-stone-600 text-sm font-light mb-6 border-b border-stone-100 pb-6">
+                            Perfect for small, intimate gatherings, local birthdays, or minimalist micro-weddings requiring direct day-of timeline handling.
+                        </p>
+                        <ul class="space-y-4 text-sm font-medium text-stone-700 mb-8">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-500 mt-0.5"></i> Single Event Coordinator Asset</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-500 mt-0.5"></i> Vendor Referrals & Liaison Support</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-500 mt-0.5"></i> 6-Hour Day-of Runtime Coordination</li>
+                            <li class="text-stone-400 line-through flex items-start gap-3"><i class="fa-solid fa-xmark mt-0.5"></i> Custom Concept Floral Architecture</li>
+                        </ul>
+                    </div>
+                    <button onclick="openBookingModal('Silver Elegance Package')" class="w-full py-3 rounded-xl border border-stone-300 hover:border-amber-500 hover:bg-amber-500 hover:text-white font-bold uppercase tracking-wider text-xs transition-all duration-300">
+                        Inquire Package
+                    </button>
+                </div>
+
+                <!-- Package 2 (Featured) -->
+                <div class="bg-stone-900 rounded-2xl border-2 border-amber-400 p-8 flex flex-col justify-between shadow-xl text-white relative transform md:-translate-y-4">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-amber-400 text-stone-950 font-bold text-xs uppercase tracking-widest px-4 py-1 rounded-full shadow">
+                        Most Popular
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-1">Full-Service Management</span>
+                        <h3 class="font-serif text-2xl font-bold mb-4">Gold Signature</h3>
+                        <div class="mb-6 flex items-baseline gap-1">
+                            <span class="text-4xl font-serif font-bold text-amber-400">$6,999</span>
+                            <span class="text-stone-400 text-xs">/ Full Event</span>
+                        </div>
+                        <p class="text-stone-400 text-sm font-light mb-6 border-b border-stone-800 pb-6">
+                            Our premier standard for larger luxury marriages, detailed company networking events, and elaborate theme parties.
+                        </p>
+                        <ul class="space-y-4 text-sm font-medium text-stone-200 mb-8">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-400 mt-0.5"></i> Two Dedicated Dedicated Project managers</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-400 mt-0.5"></i> Complete Sourcing & Contract Negotiations</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-400 mt-0.5"></i> Full Stage Design & Mood Board Creations</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-400 mt-0.5"></i> End-to-End Floor Timeline Directing</li>
+                        </ul>
+                    </div>
+                    <button onclick="openBookingModal('Gold Signature Package')" class="w-full py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 font-bold uppercase tracking-wider text-xs transition-all duration-300 shadow-md">
+                        Inquire Package
+                    </button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-8 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow relative">
+                    <div>
+                        <span class="text-xs font-bold text-stone-400 uppercase tracking-widest block mb-1">Bespoke Couture Experience</span>
+                        <h3 class="font-serif text-2xl font-bold text-stone-900 mb-4">Platinum Royal</h3>
+                        <div class="mb-6 flex items-baseline gap-1">
+                            <span class="text-3xl font-serif font-bold text-stone-900">$12,500</span>
+                            <span class="text-stone-500 text-xs">/ Bespoke Event</span>
+                        </div>
+                        <p class="text-stone-600 text-sm font-light mb-6 border-b border-stone-100 pb-6">
+                            Unlimited scale, premium multi-day destination event production. Includes high-profile security, tailored concierge services for out-of-town guests.
+                        </p>
+                        <ul class="space-y-4 text-sm font-medium text-stone-700 mb-8">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-500 mt-0.5"></i> Unlimited Consultations & 24/7 Support Line</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-500 mt-0.5"></i> Full Destination Travel Logistics Management</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-500 mt-0.5"></i> Custom Immersive Lighting & Audio Engineers</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-amber-500 mt-0.5"></i> Complete Post-Event Cleanup & Tear Down</li>
+                        </ul>
+                    </div>
+                    <button onclick="openBookingModal('Platinum Royal Package')" class="w-full py-3 rounded-xl border border-stone-300 hover:border-amber-500 hover:bg-amber-500 hover:text-white font-bold uppercase tracking-wider text-xs transition-all duration-300">
+                        Inquire Package
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- TESTIMONIALS SLIDER SECTION                -->
+    <!-- ========================================== -->
+    <section class="py-24 bg-stone-900 text-white relative overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-serif text-[18rem] font-bold text-white/5 pointer-events-none select-none">
+            Stories
+        </div>
+        
+        <div class="max-w-4xl px-6 mx-auto text-center relative z-10">
+            <i class="fa-solid fa-quote-left text-amber-400 text-5xl mb-8 block"></i>
+            
+            <!-- Carousel Wrappers -->
+            <div id="testimonial-container" class="min-h-56 flex flex-col justify-center items-center">
+                <p id="testimonial-text" class="font-serif text-xl sm:text-2xl lg:text-3xl italic font-light leading-relaxed mb-8 transition-all duration-500 opacity-100">
+                    "Celebration Craft made our dream wedding feel absolutely effortless. Their attention to detail, styling, and calm execution during the day let us live in the moment fully."
+                </p>
+                <div class="flex items-center gap-4 transition-all duration-500 opacity-100" id="testimonial-author-box">
+                    <img id="testimonial-img" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200" alt="Client Face" class="w-14 h-14 rounded-full object-cover border-2 border-amber-400 shadow">
+                    <div class="text-left">
+                        <h5 id="testimonial-name" class="font-bold text-sm tracking-wide">Eleanor & James Vance</h5>
+                        <p id="testimonial-meta" class="text-xs text-stone-400">Married at The Emerald Glasshouse, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manual Controls -->
+            <div class="flex justify-center items-center gap-4 mt-12">
+                <button onclick="prevTestimonial()" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:border-amber-400 text-stone-300 hover:text-amber-400 transition-colors cursor-pointer">
+                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                </button>
+                <button onclick="nextTestimonial()" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:border-amber-400 text-stone-300 hover:text-amber-400 transition-colors cursor-pointer">
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- ABOUT / TEAM FOCUS SECTION                 -->
+    <!-- ========================================== -->
+    <section id="about" class="py-24 lg:py-32 bg-stone-50">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto grid lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-6 relative">
+                <div class="w-full h-[500px] rounded-2xl overflow-hidden shadow-2xl relative z-10">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=1000" alt="Lead Designer" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-amber-400 rounded-2xl -z-0 shadow-lg hidden sm:block flex flex-col justify-end p-6">
+                    <p class="font-serif text-4xl font-extrabold text-stone-950">12</p>
+                    <p class="text-xs font-bold text-stone-800 uppercase tracking-widest mt-1">Years of Creative Magic</p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block">The Masterminds</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-stone-900">Driven by Obsession for Perfection</h2>
+                <div class="w-12 h-1 bg-amber-500 rounded"></div>
+                <p class="text-stone-600 font-light leading-relaxed">
+                    Founded in 2014, Celebration Craft emerged from a singular shared philosophy: no two celebrations should ever feel identical. We approach spatial design, timeline sequencing, and hospitality with a tailored eye for artistic premium aesthetics.
+                </p>
+                <p class="text-stone-600 font-light leading-relaxed">
+                    Our multi-disciplinary team consists of top floral artists, sound production engineers, luxury culinary connoisseurs, and meticulous financial coordinators working in tandem to protect your peace of mind.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-4">
+                    <div class="p-4 border border-stone-200 rounded-xl bg-white shadow-sm">
+                        <i class="fa-solid fa-wand-magic-sparkles text-amber-500 text-xl mb-2 block"></i>
+                        <h4 class="font-bold text-stone-900 text-sm uppercase tracking-wide">Bespoke Curation</h4>
+                        <p class="text-xs text-stone-500 mt-1">Custom tailormade concepts exclusively built for your identity.</p>
+                    </div>
+                    <div class="p-4 border border-stone-200 rounded-xl bg-white shadow-sm">
+                        <i class="fa-solid fa-shield-halved text-amber-500 text-xl mb-2 block"></i>
+                        <h4 class="font-bold text-stone-900 text-sm uppercase tracking-wide">Stress-Free Guarantee</h4>
+                        <p class="text-xs text-stone-500 mt-1">We handle risks, delays, and emergencies silently behind the scenes.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FAQ SECTION                                -->
+    <!-- ========================================== -->
+    <section class="py-24 bg-stone-100">
+        <div class="max-w-4xl px-6 mx-auto">
+            
+            <div class="text-center mb-16">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-3">Common Inquiries</span>
+                <h2 class="font-serif text-3xl font-bold tracking-tight text-stone-900">Frequently Answered Questions</h2>
+            </div>
+
+            <!-- Accordion Group -->
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm">
+                    <button onclick="toggleFaq(0)" class="w-full p-6 text-left font-serif font-bold text-stone-900 hover:text-amber-600 flex items-center justify-between transition-colors focus:outline-none">
+                        <span>How early should we initiate the event planning cycle?</span>
+                        <i id="faq-icon-0" class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-content-0" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-stone-50/50">
+                        <p class="p-6 text-stone-600 font-light text-sm leading-relaxed border-t border-stone-100">
+                            For grand weddings or luxury corporate galas exceeding 300 guests, we highly recommend booking our services 9 to 12 months in advance. Milestone birthdays or intimate parties can typically be planned flawlessly within 2 to 4 months.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm">
+                    <button onclick="toggleFaq(1)" class="w-full p-6 text-left font-serif font-bold text-stone-900 hover:text-amber-600 flex items-center justify-between transition-colors focus:outline-none">
+                        <span>Do you manage events outside of the current listed locations?</span>
+                        <i id="faq-icon-1" class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-content-1" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-stone-50/50">
+                        <p class="p-6 text-stone-600 font-light text-sm leading-relaxed border-t border-stone-100">
+                            Absolutely. While we maintain core corporate partnerships with marquee venues locally, our Platinum package includes end-to-end global destination tracking, travel flight bookings, hotel room blocks, and global vendor coordination.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm">
+                    <button onclick="toggleFaq(2)" class="w-full p-6 text-left font-serif font-bold text-stone-900 hover:text-amber-600 flex items-center justify-between transition-colors focus:outline-none">
+                        <span>Can we bring outside independent catering or floral artisans?</span>
+                        <i id="faq-icon-2" class="fa-solid fa-chevron-down text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-content-2" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-stone-50/50">
+                        <p class="p-6 text-stone-600 font-light text-sm leading-relaxed border-t border-stone-100">
+                            Yes, your vision takes precedence. While our internal roster houses 5-star premium options, we gladly onboard your favorite outside specialists, reviewing their structural liability insurance and verifying operational details on your behalf.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- CONTACT & CONSULTATION FORM SECTION        -->
+    <!-- ========================================== -->
+    <section id="contact" class="py-24 lg:py-32 bg-stone-950 text-white relative">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto grid lg:grid-cols-12 gap-16 relative z-10">
+            
+            <!-- Left Info Block -->
+            <div class="lg:col-span-5 space-y-8">
+                <div>
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-3">Begin Your Journey</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight">Let's Create Something Unforgettable</h2>
+                    <div class="w-12 h-1 bg-amber-400 mt-6 rounded"></div>
+                </div>
+                <p class="text-stone-400 font-light leading-relaxed">
+                    Complete our interactive initial inquiry matrix. Our creative director typically responds via private email or phone scheduling links within 24 operational business hours.
+                </p>
+                <div class="space-y-4 text-sm text-stone-300">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-amber-400 shadow">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <span>concierge@celebrationcraft.com</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-amber-400 shadow">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <span>+1 (800) 459-3221</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-stone-900 border border-stone-800 flex items-center justify-center text-amber-400 shadow">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <span>742 Luxury Boulevard, Suite 100, Los Angeles, CA</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interactive Form Block -->
+            <div class="lg:col-span-7 bg-stone-900 border border-stone-800 p-8 sm:p-10 rounded-2xl shadow-2xl">
+                <form id="event-contact-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-stone-300">Full Name</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white placeholder-stone-600 focus:outline-none focus:border-amber-400 text-sm transition-colors" placeholder="Alex Morgan">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-stone-300">Email Address</label>
+                            <input type="email" required class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white placeholder-stone-600 focus:outline-none focus:border-amber-400 text-sm transition-colors" placeholder="alex@domain.com">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-stone-300">Event Type</label>
+                            <select class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-stone-300 focus:outline-none focus:border-amber-400 text-sm transition-colors">
+                                <option>Luxury Marriage / Wedding</option>
+                                <option>Milestone Birthday Bash</option>
+                                <option>Corporate Gala / Summit</option>
+                                <option>Thematic Custom Celebration</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-wider text-stone-300">Estimated Guest Count</label>
+                            <select class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-stone-300 focus:outline-none focus:border-amber-400 text-sm transition-colors">
+                                <option>Intimate (&lt; 50 guests)</option>
+                                <option>Medium (50 - 150 guests)</option>
+                                <option>Large (150 - 300 guests)</option>
+                                <option>Grand Scale (300+ guests)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-stone-300">Tell Us Your Vision</label>
+                        <textarea rows="4" required class="w-full px-4 py-3 rounded-xl bg-stone-950 border border-stone-800 text-white placeholder-stone-600 focus:outline-none focus:border-amber-400 text-sm transition-colors" placeholder="Share specific thoughts regarding themes, color motifs, dates, or desired venues..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-stone-950 text-sm font-bold uppercase tracking-widest transition-all duration-300 shadow-lg shadow-amber-400/10 cursor-pointer">
+                        Transmit Proposal Request
+                    </button>
+                </form>
+
+                <!-- Success State Overlay Alert (Hidden by default) -->
+                <div id="form-success-alert" class="hidden mt-6 p-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-sm font-medium flex items-center gap-3">
+                    <i class="fa-solid fa-circle-check text-base"></i>
+                    <span>Proposal request verified! Our creative concierge will touch base within 24 business hours.</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SITE FOOTER                                -->
+    <!-- ========================================== -->
+    <footer class="bg-stone-950 text-stone-400 border-t border-stone-900 py-12 lg:py-16">
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto flex flex-col md:flex-row justify-between items-center gap-8 border-b border-stone-900 pb-12 mb-8">
+            <a href="#" class="font-serif text-2xl font-bold tracking-wide text-white">
+                Celebration<span class="text-amber-500">Craft</span>
+            </a>
+            <div class="flex flex-wrap justify-center gap-8 text-sm font-medium">
+                <a href="#hero" class="hover:text-amber-400 transition-colors">Home</a>
+                <a href="#services" class="hover:text-amber-400 transition-colors">Services</a>
+                <a href="#gallery" class="hover:text-amber-400 transition-colors">Portfolio</a>
+                <a href="#venues" class="hover:text-amber-400 transition-colors">Venues</a>
+                <a href="#pricing" class="hover:text-amber-400 transition-colors">Packages</a>
+            </div>
+            <!-- Socials -->
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full bg-stone-900 flex items-center justify-center hover:text-amber-400 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-stone-900 flex items-center justify-center hover:text-amber-400 transition-colors"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-stone-900 flex items-center justify-center hover:text-amber-400 transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-stone-900 flex items-center justify-center hover:text-amber-400 transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="max-w-7xl px-6 lg:px-12 mx-auto flex flex-col sm:flex-row justify-between items-center text-xs gap-4 font-light">
+            <p>&copy; 2026 Celebration Craft Inc. All rights reserved globally.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:underline">Privacy Charter</a>
+                <a href="#" class="hover:underline">Terms of Performance</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- INTERACTIVE PRICING INQUIRY MODAL POPUP     -->
+    <!-- ========================================== -->
+    <div id="booking-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-stone-950/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-white text-stone-900 max-w-lg w-full p-8 rounded-2xl shadow-2xl relative mx-4 transform scale-95 transition-transform duration-300" id="modal-container">
+            <button onclick="closeBookingModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full hover:bg-stone-100 flex items-center justify-center text-stone-400 hover:text-stone-700 transition-colors focus:outline-none">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">Instant Hold Matrix</span>
+            <h3 class="font-serif text-2xl font-bold mb-4" id="modal-title-package">Inquire Package</h3>
+            <p class="text-stone-500 font-light text-sm mb-6">
+                Lock down structural calendar availability for this dynamic production scale layout. Final customization details will follow.
+            </p>
+            <form onsubmit="handleModalSubmit(event)" class="space-y-4">
+                <input type="hidden" id="modal-package-input" name="selected_package">
+                <div class="space-y-1">
+                    <label class="text-xs font-bold uppercase text-stone-700">Full Name</label>
+                    <input type="text" required class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-500 text-sm" placeholder="Alex Morgan">
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs font-bold uppercase text-stone-700">Phone Contact</label>
+                    <input type="tel" required class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-amber-500 text-sm" placeholder="+1 (555) 019-2834">
+                </div>
+                <button type="submit" class="w-full py-3.5 mt-2 rounded-xl bg-stone-900 text-white text-xs font-bold uppercase tracking-widest hover:bg-stone-800 transition-colors shadow">
+                    Confirm Package Hold
+                </button>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!-- INTERACTIVE JAVASCRIPT LOGIC OPERATIONS    -->
+    <!-- ========================================== -->
+    <script>
+        // --- NAVBAR SCROLL STATE MANAGER ---
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            const links = document.querySelectorAll('.id-nav-link');
+            const logo = document.querySelector('.id-nav-logo');
+            const btn = document.querySelector('.id-nav-btn');
+
+            if (window.scrollY > 50) {
+                nav.classList.remove('bg-transparent', 'py-6');
+                nav.classList.add('bg-white', 'py-4', 'shadow-md', 'bg-blur');
+                logo.classList.remove('text-white');
+                logo.classList.add('text-stone-900');
+                btn.classList.remove('text-white', 'border-white');
+                btn.classList.add('text-stone-900', 'border-stone-900', 'hover:bg-amber-500', 'hover:border-amber-500', 'hover:text-white');
+                links.forEach(l => {
+                    l.classList.remove('text-white/90');
+                    l.classList.add('text-stone-700', 'hover:text-amber-600');
+                });
+            } else {
+                nav.classList.remove('bg-white', 'py-4', 'shadow-md', 'bg-blur');
+                nav.classList.add('bg-transparent', 'py-6');
+                logo.classList.remove('text-stone-900');
+                logo.classList.add('text-white');
+                btn.classList.add('text-white', 'border-white');
+                btn.classList.remove('text-stone-900', 'border-stone-900');
+                links.forEach(l => {
+                    l.classList.add('text-white/90');
+                    l.classList.remove('text-stone-700', 'hover:text-amber-600');
+                });
+            }
+        });
+
+        // --- MOBILE DRAWER TOGGLE ---
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const bar1 = document.getElementById('bar1');
+        const bar2 = document.getElementById('bar2');
+        const bar3 = document.getElementById('bar3');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenu.classList.contains('translate-x-full');
+            if(isOpen) {
+                mobileMenu.classList.add('translate-x-full');
+                bar1.classList.remove('rotate-45', 'translate-y-1.5');
+                bar2.classList.remove('opacity-0');
+                bar3.classList.remove('-rotate-45', '-translate-y-1.5');
+            } else {
+                mobileMenu.classList.remove('translate-x-full');
+                bar1.classList.add('rotate-45', 'translate-y-1.5');
+                bar2.classList.add('opacity-0');
+                bar3.classList.add('-rotate-45', '-translate-y-1.5');
+            }
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+                bar1.classList.remove('rotate-45', 'translate-y-1.5');
+                bar2.classList.remove('opacity-0');
+                bar3.classList.remove('-rotate-45', '-translate-y-1.5');
+            });
+        });
+
+        // --- SERVICES TAB SYSTEM ---
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+                content.classList.remove('opacity-100');
+                content.classList.add('opacity-0');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-white', 'text-stone-900', 'shadow-sm', 'active');
+                btn.classList.add('text-stone-600');
+                const icon = btn.querySelector('i');
+                if(icon) icon.classList.replace('text-amber-500', 'text-stone-400');
+            });
+
+            const currentBtn = document.getElementById(`tab-btn-${tabId}`);
+            const currentTab = document.getElementById(`tab-${tabId}`);
+            
+            currentTab.classList.remove('hidden');
+            setTimeout(() => {
+                currentTab.classList.replace('opacity-0', 'opacity-100');
+            }, 50);
+
+            currentBtn.classList.add('bg-white', 'text-stone-900', 'shadow-sm', 'active');
+            const icon = currentBtn.querySelector('i');
+            if(icon) icon.classList.replace('text-stone-400', 'text-amber-500');
+        }
+
+        // --- FILTERABLE GALLERY SYSTEM ---
+        function filterGallery(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-amber-400', 'text-stone-950', 'border-amber-400', 'active');
+                btn.classList.add('border-white/20', 'text-stone-300', 'hover:text-white');
+            });
+
+            const activeBtn = document.getElementById(`filter-btn-${category}`);
+            activeBtn.classList.add('bg-amber-400', 'text-stone-950', 'border-amber-400', 'active');
+            activeBtn.classList.remove('border-white/20', 'text-stone-300');
+
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                    setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                    setTimeout(() => { item.style.display = 'none'; }, 300);
+                }
+            });
+        }
+
+        // --- VENUE INTERACTIVE DISPLAY SLIDER DATA ---
+        const venuesData = [
+            {
+                title: "The Grand Emerald Glasshouse",
+                desc: "An absolute dream structure architected from dynamic panoramic clear-pane smart glass ceiling structures. Offers pristine lush natural climate integrations perfect for luxury daytime botanical unions or evening starlight galas.",
+                img: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=1200",
+                capacity: "Cap: 450 Guests"
+            },
+            {
+                title: "Château de Lumière Estate",
+                desc: "Transport your entire layout framework directly into authentic historical French aristocracy. Breathtaking structural gardens, ornate hand-carved stone fountains, and grand architectural ballrooms fit for classic timeless fairytale royalty.",
+                img: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1200",
+                capacity: "Cap: 700 Guests"
+            },
+            {
+                title: "The Horizon Sky Deck Lounge",
+                desc: "Elevated directly above the metropolitan clouds on the 84th penthouse tier. Includes high-profile clean modern design layouts, dynamic structural floor-to-ceiling perimeter views, and sophisticated built-in ambient lighting architecture.",
+                img: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=1200",
+                capacity: "Cap: 250 Guests"
+            }
+        ];
+
+        function showVenue(index) {
+            document.querySelectorAll('.venue-thumb').forEach(thumb => {
+                thumb.classList.remove('border-amber-500', 'active');
+                thumb.classList.add('border-stone-200');
+            });
+            document.getElementById(`venue-card-${index}`).classList.add('border-amber-500', 'active');
+            document.getElementById(`venue-card-${index}`).classList.remove('border-stone-200');
+
+            const displayImg = document.getElementById('venue-display-img');
+            displayImg.style.opacity = '0.4';
+            
+            setTimeout(() => {
+                displayImg.src = venuesData[index].img;
+                document.getElementById('venue-display-title').textContent = venuesData[index].title;
+                document.getElementById('venue-display-desc').textContent = venuesData[index].desc;
+                document.getElementById('venue-display-capacity').textContent = venuesData[index].capacity;
+                displayImg.style.opacity = '1';
+            }, 300);
+        }
+
+        // --- TESTIMONIALS DATA MATRICES SLIDER ---
+        const testimonials = [
+            {
+                text: `"Celebration Craft made our dream wedding feel absolutely effortless. Their attention to detail, styling, and calm execution during the day let us live in the moment fully."`,
+                name: "Eleanor & James Vance",
+                meta: "Married at The Emerald Glasshouse, 2025",
+                img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200"
+            },
+            {
+                text: `"Our annual global tech launch summit was pristine. Sound architecture, VIP registrations tracking, and catering logistics execution were treated with pure world-class professionalism."`,
+                name: "Marcus Sterling",
+                meta: "VP of Operations, NextGen Tech Inc.",
+                img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200"
+            },
+            {
+                text: `"For my wife's golden milestone 50th birthday, they constructed an absolute wonderland. Our friends are still calling it the party of the decade!"`,
+                name: "Robert Harrison",
+                meta: "Private Residence Bash, Malibu",
+                img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200"
+            }
+        ];
+        let currentTestimonialIndex = 0;
+
+        function updateTestimonial(index) {
+            const textElement = document.getElementById('testimonial-text');
+            const authorBox = document.getElementById('testimonial-author-box');
+            
+            textElement.style.opacity = '0';
+            authorBox.style.opacity = '0';
+            
+            setTimeout(() => {
+                textElement.textContent = testimonials[index].text;
+                document.getElementById('testimonial-img').src = testimonials[index].img;
+                document.getElementById('testimonial-name').textContent = testimonials[index].name;
+                document.getElementById('testimonial-meta').textContent = testimonials[index].meta;
+                
+                textElement.style.opacity = '1';
+                authorBox.style.opacity = '1';
+            }, 350);
+        }
+
+        function nextTestimonial() {
+            currentTestimonialIndex = (currentTestimonialIndex + 1) % testimonials.length;
+            updateTestimonial(currentTestimonialIndex);
+        }
+
+        function prevTestimonial() {
+            currentTestimonialIndex = (currentTestimonialIndex - 1 + testimonials.length) % testimonials.length;
+            updateTestimonial(currentTestimonialIndex);
+        }
+
+        // --- FAQ ACCORDION HANDLER ---
+        function toggleFaq(index) {
+            const content = document.getElementById(`faq-content-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            
+            if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                content.style.maxHeight = '0px';
+                icon.classList.remove('rotate-180');
+            } else {
+                // Close all others first
+                for(let i=0; i<3; i++) {
+                    const c = document.getElementById(`faq-content-${i}`);
+                    const ic = document.getElementById(`faq-icon-${i}`);
+                    if (c) c.style.maxHeight = '0px';
+                    if (ic) ic.classList.remove('rotate-180');
+                }
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        // --- FORMS SUBMIT OPERATIONS ---
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const alertBox = document.getElementById('form-success-alert');
+            alertBox.classList.remove('hidden');
+            e.target.reset();
+            setTimeout(() => { alertBox.classList.add('hidden'); }, 6000);
+        }
+
+        // --- INQUIRY MODAL LOGICS SYSTEM ---
+        function openBookingModal(packageName) {
+            document.getElementById('modal-title-package').textContent = `Inquire: ${packageName}`;
+            document.getElementById('modal-package-input').value = packageName;
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.replace('opacity-0', 'opacity-100');
+                document.getElementById('modal-container').classList.replace('scale-95', 'scale-100');
+            }, 50);
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            document.getElementById('modal-container').classList.replace('scale-100', 'scale-95');
+            modal.classList.replace('opacity-100', 'opacity-0');
+            setTimeout(() => { modal.classList.add('hidden'); }, 300);
+        }
+
+        function handleModalSubmit(e) {
+            e.preventDefault();
+            alert(`Inquiry hold generated successfully for ${document.getElementById('modal-package-input').value}! Our coordinator will dial your contact line immediately.`);
+            closeBookingModal();
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
